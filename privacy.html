@@ -20,13 +20,14 @@ a{color:var(--accent)} ul{padding-left:22px}
 <body>
 <main>
 <h1>Block Hatch Privacy Policy</h1>
-<p class="meta">Effective date: 25 November 2026 · Developer: Block Hatch Games (Mohamed Fares Anwar Elhati), United Arab Emirates</p>
+<p class="meta">Effective date: 30 November 2026 · Developer: Block Hatch Games (Mohamed Fares Anwar Elhati), United Arab Emirates</p>
 
 <p>This policy explains what information the Block Hatch game ("the game") uses, why, and the choices you have. The game is published by an individual developer ("we", "us").</p>
 
 <h2>1. Information we collect</h2>
-<p>We do not ask you to create an account, and we do not collect your real name, email, phone number or contacts.</p>
-<p>Your game progress (board, levels, coins, collected pals, evolution stars, power-ups, missions, daily gift streak and settings) is saved on your own device. It is deleted when you uninstall the game or clear its data.</p>
+<p>You can play without an account. We do not collect your real name, phone number or contacts.</p>
+<p>Your game progress (board, levels, coins, collected pals, evolution stars, power-ups, missions, daily gift streak and settings) is saved on your own device. It is deleted when you uninstall the game or clear its data, unless you turned on cloud save (below).</p>
+<p><b>Optional cloud save (Sign in with Google).</b> If you choose to sign in, Firebase Authentication (a Google service) receives your Google account ID and email address and links them to the game's random player ID. A copy of your game progress (the same data listed above) is then stored in Google Firebase (Cloud Firestore) so you can keep it when you change phones or reinstall. We use your email only to show which account is signed in; we never send you emails or use it for ads. You can sign out at any time, and Settings › Save progress › Delete my account deletes your cloud copy and your sign-in account for good (the game on your phone stays).</p>
 
 <h2>2. Leaderboards and game statistics</h2>
 <p>The game uses Google Firebase, a service from Google:</p>
@@ -36,6 +37,7 @@ a{color:var(--accent)} ul{padding-left:22px}
 <li><b>Game settings.</b> The game may download updated game settings (for example reward amounts, events and which features are switched on) from Firebase.</li>
 <li><b>Crash and error reports.</b> If the app crashes or the game hits an error, Firebase Crashlytics (a Google service) sends a crash report so we can fix it: what went wrong and where, the device model, operating system, app version, the time, and a random installation ID created for crash reports. It contains no name, contact details or advertising identifier, and we use it only to fix problems.</li>
 <li><b>Invite codes.</b> Each player has a short invite code made from the random player ID. If you enter a friend's code, we store that code together with your random player ID and the time, so both of you can receive the reward. Invite records do not contain names or contact details.</li>
+<li><b>App integrity (Firebase App Check).</b> To stop cheating and fake requests, the game asks Google Play Integrity for a short-lived token that shows the request comes from the real Block Hatch app on a genuine device, and sends it with leaderboard and cloud-save requests. It contains no name, contact details or advertising identifier.</li>
 <li><b>Leagues and daily challenges.</b> Weekly league points and daily challenge scores are stored like other leaderboard scores (random player ID, nickname, score, buddy pal and supporter level).</li>
 </ul>
 <p>Google's privacy information for Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>. To remove your leaderboard entries, email us your nickname.</p>
