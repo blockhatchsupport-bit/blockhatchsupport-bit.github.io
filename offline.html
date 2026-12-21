@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block Hatch offline: a block puzzle that needs no internet</title>
+<meta name="description" content="Block Hatch works offline: levels, the daily challenge, your pals and your progress run with no connection. Only leagues, prices and ads need internet.">
+<link rel="canonical" href="https://blockhatchsupport-bit.github.io/offline.html">
+<meta property="og:title" content="Playing with no internet | Block Hatch">
+<meta property="og:description" content="Block Hatch works offline: levels, the daily challenge, your pals and your progress run with no connection. Only leagues, prices and ads need internet.">
+<meta property="og:image" content="https://blockhatchsupport-bit.github.io/img/feature.jpg">
+<meta property="og:url" content="https://blockhatchsupport-bit.github.io/offline.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Block Hatch work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Levels, the daily challenge, your pals, your coins and your progress all work with no connection at all. You can play the whole game on a plane or in the metro."}}, {"@type": "Question", "name": "What needs internet?", "acceptedAnswer": {"@type": "Answer", "text": "Only four things: leaderboards, weekly leagues, loading prices in the shop, and ads. Everything else is on your phone."}}, {"@type": "Question", "name": "Will I lose my progress if I play offline?", "acceptedAnswer": {"@type": "Answer", "text": "No. Progress is saved on your phone as you play, online or not. The optional sign-in is only there to carry progress to another device."}}, {"@type": "Question", "name": "Do I need an account to play offline?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no login anywhere in the game. Leaderboards use a pal nickname such as Pip 123, which you can change."}}, {"@type": "Question", "name": "Are there ads when I am offline?", "acceptedAnswer": {"@type": "Answer", "text": "No. Ads need a connection, so an offline game has none. When you are online, ads only appear between games, never during a move."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=Nunito:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060d24;--bg2:#142a5e;--card:rgba(43,85,184,.22);--line:rgba(242,193,78,.28);--fg:#f2f5ff;--muted:#a9bde6;--accent:#f2c14e;--pink:#2ec4c9;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;color:var(--fg);font:17px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;padding:36px 16px;
+ background:radial-gradient(1200px 600px at 50% -10%,#2b55b8 0%,transparent 60%),radial-gradient(800px 500px at 100% 100%,#0b1638 0%,transparent 60%),linear-gradient(180deg,var(--bg2),var(--bg) 70%)}
+main{max-width:660px;margin:0 auto;text-align:center}
+h1,h2,h3,.soon b{font-family:Fredoka,Nunito,system-ui,sans-serif}
+.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 0 0 3px #f2c14e,0 10px 40px rgba(46,196,201,.45)}
+h1{font-size:38px;margin:18px 0 4px;line-height:1.15;color:var(--accent);text-shadow:0 3px 0 #7a4a06,0 8px 24px rgba(0,0,0,.4)}
+.tag{color:var(--muted);margin:0 0 22px;font-weight:700}
+.soon{text-decoration:none;display:inline-flex;align-items:center;gap:12px;background:#0b1638;color:#fff;border-radius:14px;padding:10px 22px;border:1.5px solid rgba(255,210,63,.6);box-shadow:0 0 24px rgba(255,210,63,.18);justify-content:center}
+.soon small{display:block;font-size:11px;line-height:1;opacity:.85;letter-spacing:.06em;font-weight:800}.soon b{display:block;font-size:21px;line-height:1.2}
+.stores{display:flex;justify-content:center;align-items:stretch;gap:12px;flex-wrap:wrap}
+.soonNote{color:var(--muted);font-size:14px;margin:10px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:left;margin:16px 0;backdrop-filter:blur(4px)}
+.card h2{font-size:21px;margin:0 0 8px;color:var(--accent)}
+.card h3{font-size:17px;margin:16px 0 4px;color:var(--fg)}
+.card ul{margin:0;padding-left:20px;color:var(--muted)}
+.card p{color:var(--muted)}
+.card ul.pals{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pals li{background:rgba(11,22,56,.5);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.pals b{display:block;color:var(--accent);font-family:Fredoka,Nunito,sans-serif;font-size:18px}
+.pals span{color:var(--muted);font-size:14px}
+.faq details{border-top:1px solid var(--line);padding:10px 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"\2013"}
+.faq p{margin:6px 0 0;color:var(--muted)}
+a{color:var(--accent)}
+nav{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+footer{color:var(--muted);font-size:14px;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+<a href="index.html"><img class="icon" src="icon.png" alt="Block Hatch app icon"></a>
+<h1>Playing with no internet</h1>
+<p class="tag">The whole game runs offline. Here is exactly what does and does not need a connection.</p>
+<div class="stores">
+<a class="soon" href="https://play.google.com/store/apps/details?id=com.blockhatch.game&amp;referrer=utm_source%3Dsite%26utm_medium%3Doffline-page%26utm_campaign%3Dsite" rel="noopener" aria-label="Get Block Hatch on Google Play">
+ <svg width="28" height="30" viewBox="0 0 28 30" aria-hidden="true"><path d="M1 1l15 14L1 29c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z" fill="#00d7fe"/><path d="M21 10l-5 5 5 5 5.3-3c1.5-.9 1.5-3.1 0-4z" fill="#ffce00"/><path d="M16 15L1 29c.6.3 1.4.3 2-.1L21 20z" fill="#ff3a44"/><path d="M16 15L1 1c.6-.3 1.4-.3 2 .1L21 10z" fill="#00f076"/></svg>
+ <span><small>GET IT ON</small><b>Google Play</b></span></a>
+<a class="soon" href="https://apps.apple.com/app/id6842497470?ct=site-offline-page&amp;mt=8" rel="noopener" aria-label="Get Block Hatch on the App Store">
+ <span><small>DOWNLOAD ON THE</small><b>App Store</b></span></a>
+<a class="soon" href="https://gamejolt.com/games/block-hatch/1127264" rel="noopener" aria-label="Play Block Hatch free in your browser on Game Jolt">
+ <svg width="28" height="30" viewBox="0 0 28 30" aria-hidden="true"><circle cx="14" cy="15" r="12" fill="none" stroke="#ffce00" stroke-width="2.5"/><path d="M9 15h10M14 10v10" stroke="#ffce00" stroke-width="2.5" stroke-linecap="round"/></svg>
+ <span><small>PLAY FREE IN YOUR</small><b>Browser</b></span></a>
+</div>
+<p class="soonNote">Free to play · iPhone &amp; Android · the whole game works with no connection</p>
+<div class="card">
+<h2>Built to work with no signal</h2>
+<p>Most puzzle games stop at the first loading screen when the signal drops. Block Hatch does not. The board, the levels, the pals and your save are all on the phone, so the game opens and plays the same on a plane, in a lift or in the metro.</p>
+<h3>Works with no internet</h3>
+<ul>
+<li>Every level and the daily challenge</li>
+<li>Hatching, evolving and housing your pals</li>
+<li>Coins, achievements, surprise gifts and the shop you already own</li>
+<li>Music, sound and all 12 languages</li>
+<li>Your save, which is written to the phone after every game</li>
+</ul>
+<h3>Needs internet</h3>
+<ul>
+<li>Leaderboards and weekly leagues</li>
+<li>Loading prices and making a purchase</li>
+<li>Ads, including the optional reward videos</li>
+<li>The optional sign-in that carries progress to another device</li>
+</ul>
+<p>When the connection comes back these start working again by themselves. Nothing has to be re-downloaded.</p>
+</div>
+<div class="card faq">
+<h2>Questions about offline play</h2>
+<details><summary>Does Block Hatch work without internet?</summary><p>Yes. Levels, the daily challenge, your pals, your coins and your progress all work with no connection at all. You can play the whole game on a plane or in the metro.</p></details>
+<details><summary>What needs internet?</summary><p>Only four things: leaderboards, weekly leagues, loading prices in the shop, and ads. Everything else is on your phone.</p></details>
+<details><summary>Will I lose my progress if I play offline?</summary><p>No. Progress is saved on your phone as you play, online or not. The optional sign-in is only there to carry progress to another device.</p></details>
+<details><summary>Do I need an account to play offline?</summary><p>No. There is no login anywhere in the game. Leaderboards use a pal nickname such as Pip 123, which you can change.</p></details>
+<details><summary>Are there ads when I am offline?</summary><p>No. Ads need a connection, so an offline game has none. When you are online, ads only appear between games, never during a move.</p></details>
+</div>
+<div class="card">
+<h2>Keep reading</h2>
+<p><a href="play.html">Three ways to play free</a> · <a href="pals.html">The 12 pals and how to hatch them</a> · <a href="help.html">Help</a></p>
+</div>
+<nav><a href="index.html">Home</a><a href="play.html">Play free</a><a href="offline.html">Offline</a><a href="pals.html">The 12 pals</a><a href="help.html">Help</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="delete-data.html">Delete your data</a></nav>
+<footer>© 2026 Block Hatch Games (Mohamed Fares Anwar Elhati), United Arab Emirates</footer>
+</main>
+</body>
+</html>
