@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Block Hatch Games: media relay</title></head>
+<body style="font-family:sans-serif;background:#0b1030;color:#fff;padding:20px">
+<p id="s">Preparing file...</p>
+<script>
+// Internal tool for the Block Hatch Games team: hands one of our own staged videos to our Meta Business Suite tab.
+(async()=>{const s=document.getElementById('s');
+const f=new URLSearchParams(location.search).get('f')||'';
+if(!/^short\d+\.mp4$/.test(f)||!window.opener){s.textContent='Nothing to do.';return;}
+try{const b=await (await fetch('https://raw.githubusercontent.com/blockhatchsupport-bit/blockhatchsupport-bit.github.io/media-staging/'+f)).blob();
+const file=new File([b],'block-hatch-'+f,{type:'video/mp4'});
+window.opener.postMessage({bhfile:file},'https://business.facebook.com');
+s.textContent='Sent '+f+' ('+b.size+' bytes). You can close this window.';}catch(e){s.textContent='Error: '+e.message;}})();
+</script></body></html>

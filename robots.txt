@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /tools/
 
 Sitemap: https://blockhatchsupport-bit.github.io/sitemap.xml
